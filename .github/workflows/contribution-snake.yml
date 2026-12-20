@@ -1,4 +1,4 @@
-name: Update contribution snake
+name: Update contribution animations
 
 on:
   schedule:
@@ -30,15 +30,22 @@ jobs:
             assets/snake.svg?palette=github-light&color_snake=#087e8b&color_dots=#ebf1f5,#bce7e5,#69c4c8,#2794a6,#135b7d
             assets/snake-dark.svg?palette=github-dark&color_snake=#9df9ee&color_dots=#172638,#204b65,#2c8193,#57b9c1,#8ee9df
 
+      - name: Render 3D contribution calendar
+        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d.json
+
       - name: Publish animations
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/snake.svg assets/snake-dark.svg
+          git add assets/snake.svg assets/snake-dark.svg profile-3d-contrib/profile-ice.svg
           if git diff --cached --quiet; then
             echo 'Contribution animations are already up to date.'
             exit 0
           fi
-          git commit -m 'Update contribution snake animations'
+          git commit -m 'Update contribution visualizations'
           git pull --rebase origin main
           git push origin HEAD:main

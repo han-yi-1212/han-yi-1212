@@ -1,0 +1,21 @@
+{
+  "type": "normal",
+  "fileName": "profile-ice.svg",
+  "backgroundColor": "#F2F8FB",
+  "foregroundColor": "#16314A",
+  "strongColor": "#087E8B",
+  "weakColor": "#577A91",
+  "radarColor": "#269DAB",
+  "growingAnimation": true,
+  "contribColors": ["#DCEAF1", "#BCE7E5", "#69C4C8", "#2794A6", "#135B7D"],
+  "darkMode": {
+    "type": "normal",
+    "backgroundColor": "#0D1B2C",
+    "foregroundColor": "#D5E7F4",
+    "strongColor": "#8EE9DF",
+    "weakColor": "#8CAFC3",
+    "radarColor": "#57B9C1",
+    "growingAnimation": true,
+    "contribColors": ["#172638", "#204B65", "#2C8193", "#57B9C1", "#8EE9DF"]
+  }
+}
