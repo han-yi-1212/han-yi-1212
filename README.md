@@ -1,5 +1,6 @@
 <div align="center">
   <img src="./assets/banner.svg" width="100%" alt="HAN YI — AI, Full-stack, Open source" />
+  <img src="./assets/typing.svg" width="100%" alt="动态打字介绍：AI Agents, RAG, Voice AI, Vue 3, Spring Boot, Python, Knowledge Graphs, Open Source" />
 
   <h1>你好，我是寒逸 👋</h1>
   <p><strong>探索 AI 应用、全栈开发与有趣的开源项目。</strong></p>
@@ -42,8 +43,19 @@
   <img width="75%" src="https://streak-stats.demolab.com?user=han-yi-1212&amp;hide_border=true&amp;background=0D1B2C&amp;ring=6EDBD7&amp;fire=6EDBD7&amp;currStreakLabel=6EDBD7&amp;sideLabels=D5E7F4&amp;currStreakNum=D5E7F4&amp;sideNums=D5E7F4&amp;dates=9DB7CA" alt="GitHub contribution streak" />
 </div>
 
+## 贡献贪吃蛇 · Contribution snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/snake.svg" />
+    <img src="./assets/snake.svg" width="100%" alt="寒逸 GitHub 贡献图贪吃蛇动画" />
+  </picture>
+  <p><sub>基于真实 GitHub 贡献记录生成，每日由 GitHub Actions 自动更新。</sub></p>
+</div>
+
 ---
 
 <p align="center">持续学习 · 保持好奇 · 动手创造</p>
 
-<p align="center"><a href="https://github.com/han-yi-1212">GitHub @han-yi-1212</a> · <a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme">Profile inspiration</a></p>
+<p align="center"><a href="https://github.com/han-yi-1212">GitHub @han-yi-1212</a> · <a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme">Profile inspiration</a> · <a href="https://github.com/Platane/snk">Contribution snake</a></p>
