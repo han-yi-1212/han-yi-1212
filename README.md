@@ -5,6 +5,7 @@
   <h1>你好，我是寒逸 👋</h1>
   <p><strong>探索 AI 应用、全栈开发与有趣的开源项目。</strong></p>
   <p>把想法变成可以使用的产品，让技术服务于真实的需求。</p>
+  <p><img src="https://komarev.com/ghpvc/?username=han-yi-1212&amp;label=PROFILE+VIEWS&amp;color=168B97&amp;style=flat-square" alt="主页访问次数" /></p>
 </div>
 
 ## 关于我 · About
@@ -34,6 +35,12 @@
 
 <p align="right"><a href="https://github.com/han-yi-1212?tab=repositories">查看全部公开仓库 →</a></p>
 
+## 成就奖杯 · GitHub trophies
+
+<div align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img width="100%" src="https://github-trophies.devomb.com/?username=han-yi-1212&amp;theme=nord&amp;no-frame=true&amp;row=1&amp;column=5&amp;margin-w=8&amp;title=Stars,Commits,Repositories,Followers,PullRequest" alt="GitHub Profile Trophy：Star、提交、关注者、Pull Request 与仓库奖杯" /></a>
+</div>
+
 ## 开源足迹 · GitHub activity
 
 <div align="center">
@@ -41,6 +48,12 @@
   <img height="156" src="https://github-readme-stats.vercel.app/api/top-langs/?username=han-yi-1212&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1B2C&amp;title_color=6EDBD7&amp;text_color=D5E7F4" alt="Most used programming languages in public repositories" />
   <br />
   <img width="75%" src="https://streak-stats.demolab.com?user=han-yi-1212&amp;hide_border=true&amp;background=0D1B2C&amp;ring=6EDBD7&amp;fire=6EDBD7&amp;currStreakLabel=6EDBD7&amp;sideLabels=D5E7F4&amp;currStreakNum=D5E7F4&amp;sideNums=D5E7F4&amp;dates=9DB7CA" alt="GitHub contribution streak" />
+</div>
+
+## 3D 贡献图 · Contribution skyline
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-ice.svg" width="100%" alt="寒逸的 3D 等距贡献日历、编程语言分布和贡献结构" />
 </div>
 
 ## 贡献贪吃蛇 · Contribution snake
@@ -58,4 +71,4 @@
 
 <p align="center">持续学习 · 保持好奇 · 动手创造</p>
 
-<p align="center"><a href="https://github.com/han-yi-1212">GitHub @han-yi-1212</a> · <a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme">Profile inspiration</a> · <a href="https://github.com/Platane/snk">Contribution snake</a></p>
+<p align="center"><a href="https://github.com/han-yi-1212">GitHub @han-yi-1212</a> · <a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme">Profile inspiration</a> · <a href="https://github.com/Platane/snk">Contribution snake</a> · <a href="https://github.com/yoshi389111/github-profile-3d-contrib">3D contributions</a></p>
