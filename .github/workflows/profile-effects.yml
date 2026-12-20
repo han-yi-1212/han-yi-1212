@@ -1,0 +1,66 @@
+name: Update creative profile effects
+
+on:
+  schedule:
+    - cron: '29 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-creative-effects
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+
+      - name: Generate gravity animation
+        uses: flycran/github-gravity@9199bac6e80ca993c83401739f3d51082de7a179 # v3.4.0
+        with:
+          username: ${{ github.repository_owner }}
+          token: ${{ github.token }}
+          text: HAN YI
+          output-path: assets/gravity.svg
+          background-color: '#0D1B2C'
+          text-color: '#9DF9EE'
+          font-size: '54'
+          max-simulation-time: '15'
+          speed: '2'
+          css: 'true'
+          animation: 'var(--n) var(--dur) linear infinite'
+          compression-tolerance: '1.0'
+
+      - name: Grow contribution bonsai
+        uses: egorthinks/git-bonsai@665258cab3f304cfb33a96fc7bf108cec1f452f3 # v1.0.0
+        with:
+          user: ${{ github.repository_owner }}
+          github-token: ${{ github.token }}
+          output-dir: assets/bonsai
+          commit: 'false'
+
+      - name: Render latest public project updates
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_OWNER: ${{ github.repository_owner }}
+        run: python3 .github/render-project-updates.py
+
+      - name: Publish creative assets
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/gravity.svg assets/bonsai/bonsai-growth.gif assets/project-updates.svg
+          if git diff --cached --quiet; then
+            echo 'Creative assets are already up to date.'
+            exit 0
+          fi
+          git commit -m 'Update creative profile effects'
+          git pull --rebase origin main
+          git push origin HEAD:main
