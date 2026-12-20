@@ -38,6 +38,15 @@ jobs:
           animation: 'var(--n) var(--dur) linear infinite'
           compression-tolerance: '1.0'
 
+      - name: Match the ice-blue profile palette
+        run: |
+          sed -i \
+            -e 's/fill:#9be9a8/fill:#4e92b1/g' \
+            -e 's/fill:#40c463/fill:#5ebcca/g' \
+            -e 's/fill:#30a14e/fill:#75ddd6/g' \
+            -e 's/fill:#216e39/fill:#b9f6f1/g' \
+            assets/gravity.svg
+
       - name: Grow contribution bonsai
         uses: egorthinks/git-bonsai@665258cab3f304cfb33a96fc7bf108cec1f452f3 # v1.0.0
         with:

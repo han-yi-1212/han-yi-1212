@@ -18,6 +18,12 @@
       <stop stop-color="#142f47"/>
       <stop offset="1" stop-color="#0c1b31"/>
     </linearGradient>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2=".4">
+      <stop stop-color="#4f9cf0" stop-opacity="0"/>
+      <stop offset=".36" stop-color="#70e9d8" stop-opacity=".58"/>
+      <stop offset=".68" stop-color="#83c8ff" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#8c77ee" stop-opacity="0"/>
+    </linearGradient>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
       <path d="M28 0H0V28" stroke="#8ac7dc" stroke-opacity=".075" fill="none"/>
     </pattern>
@@ -32,6 +38,15 @@
     <rect width="900" height="260" fill="url(#sky)"/>
     <rect width="900" height="260" fill="url(#grid)"/>
     <ellipse cx="728" cy="90" rx="265" ry="176" fill="url(#glow)"/>
+    <g class="motion" fill="none" stroke="url(#aurora)" stroke-linecap="round">
+      <path d="M353 26C476 -43 557 107 682 57S829 -8 954 26" stroke-width="22" opacity=".23">
+        <animate attributeName="opacity" values=".12;.38;.12" dur="8s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 -12;0 8;0 -12" dur="10s" repeatCount="indefinite"/>
+      </path>
+      <path d="M418 17C544 -9 570 100 684 73S848 25 955 63" stroke-width="3" opacity=".4">
+        <animate attributeName="opacity" values=".15;.5;.15" dur="7s" repeatCount="indefinite"/>
+      </path>
+    </g>
     <g fill="none" stroke="#84d7df" stroke-opacity=".14">
       <circle cx="729" cy="119" r="90"/><circle cx="729" cy="119" r="114" stroke-dasharray="3 8"/>
       <path d="M729 0v260M590 119h278" stroke-dasharray="4 9"/>
