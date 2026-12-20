@@ -1,0 +1,44 @@
+name: Update contribution snake
+
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+
+      - name: Render light and dark contribution snakes
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg?palette=github-light&color_snake=#087e8b&color_dots=#ebf1f5,#bce7e5,#69c4c8,#2794a6,#135b7d
+            assets/snake-dark.svg?palette=github-dark&color_snake=#9df9ee&color_dots=#172638,#204b65,#2c8193,#57b9c1,#8ee9df
+
+      - name: Publish animations
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/snake.svg assets/snake-dark.svg
+          if git diff --cached --quiet; then
+            echo 'Contribution animations are already up to date.'
+            exit 0
+          fi
+          git commit -m 'Update contribution snake animations'
+          git pull --rebase origin main
+          git push origin HEAD:main
